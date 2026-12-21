@@ -1,0 +1,14 @@
+.venv/
+venv/
+.git/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb
+*.zip
+experiments/
+samples/
+datasets/
+.env
+.cache/

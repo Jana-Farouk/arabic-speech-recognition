@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arabic Speech Recognition</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <span class="brand">Speech Recognition</span>
+        <span class="header-label">Arabic ASR</span>
+    </header>
+
+    <main>
+        <section class="intro">
+            <span class="eyebrow">AUTOMATIC SPEECH RECOGNITION</span>
+            <h1>From speech to text.</h1>
+            <p>Transcribe Arabic speech and compare the performance
+                of Whisper and ArTST.</p>
+        </section>
+
+        <!-- Audio input and model selection -->
+        <section class="workspace">
+            <h2>Audio input</h2>
+            <p class="muted">Upload an audio file or record your voice.</p>
+
+            <div class="upload-area">
+                <label for="audioFile" class="upload-label">
+                    Choose audio file
+                </label>
+                <input type="file" id="audioFile"
+                       accept="audio/*,video/mp4" hidden>
+                <span id="fileName">No file selected</span>
+            </div>
+
+            <div class="record-controls">
+                <button id="recordBtn" class="secondary">
+                    Record audio
+                </button>
+                <button id="stopBtn" class="secondary" disabled>
+                    Stop recording
+                </button>
+            </div>
+
+            <audio id="audioPreview" controls hidden></audio>
+
+            <div class="model-selection">
+                <label for="model">Recognition model</label>
+                <select id="model">
+                    <option value="both">Compare both models</option>
+                    <option value="whisper">Whisper</option>
+                    <option value="artst">ArTST</option>
+                </select>
+            </div>
+
+            <button id="transcribeBtn" class="primary">
+                Transcribe audio
+            </button>
+
+            <p id="status" role="status"></p>
+        </section>
+
+        <!-- Transcription results -->
+        <section class="results">
+            <h2>Transcription results</h2>
+
+            <div class="results-grid">
+                <article class="result-card" id="whisperCard">
+                    <div class="result-header">
+                        <h3>Whisper</h3>
+                        <button class="copy-btn" data-target="whisperText">
+                            Copy
+                        </button>
+                    </div>
+                    <span class="model-info">Fine-tuned Whisper-small</span>
+                    <p id="whisperText" class="transcript"
+                        lang="ar" dir="rtl" data-placeholder="ابدأ التسجيل لعرض النص هنا"></p>
+                </article>
+
+                <article class="result-card" id="artstCard">
+                    <div class="result-header">
+                        <h3>ArTST</h3>
+                        <button class="copy-btn" data-target="artstText">
+                            Copy
+                        </button>
+                    </div>
+                    <span class="model-info">Fine-tuned ArTST v2</span>
+                    <p id="artstText" class="transcript"
+                        lang="ar" dir="rtl" data-placeholder="ابدأ التسجيل لعرض النص هنا"></p>
+                </article>
+            </div>
+        </section>
+
+        <footer>
+            Arabic Speech Recognition · Whisper &amp; ArTST
+        </footer>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

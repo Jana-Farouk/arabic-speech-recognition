@@ -1,0 +1,6 @@
+torch
+transformers==5.24.1
+peft==0.22.0
+accelerate==1.16.0
+soundfile==0.14.0
+numpy==2.4.6

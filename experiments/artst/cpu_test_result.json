@@ -1,0 +1,8 @@
+{
+    "device": "cpu",
+    "audio": "msa/test/000000.flac",
+    "reference": "هو يحبّها و هي تحبّه أيضا.",
+    "cpu_prediction": "هو يحبها وهي تحبه أيضا",
+    "saved_prediction": "هو يحبها وهي تحبه أيضا",
+    "exact_match": true
+}

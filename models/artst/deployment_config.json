@@ -1,0 +1,8 @@
+{
+    "base_model": "MBZUAI/artst_asr_v2",
+    "sampling_rate": 16000,
+    "max_length": 250,
+    "num_beams": 1,
+    "WER": 29.897473452947636,
+    "CER": 10.951359084406295
+}
